@@ -276,29 +276,43 @@ The adaptive layer determines which strategy should be used based on the observe
 
 ## Real-Time Dashboard
 
-The dashboard provides a visual representation of the protection system.
+The dashboard provides a real-time visual representation of the adaptive API protection system, including traffic, protection decisions, threat conditions, algorithm behavior, performance metrics, and security events.
 
-### Dashboard
+### Dashboard Overview
 
-![Dashboard](docs/screenshots/dashboard.png)
+The dashboard is captured across multiple views to show the complete monitoring interface.
+
+![Adaptive API Protection Dashboard](screenshots/Dashboard.png)
+
+![Adaptive API Protection Dashboard - View 2](screenshots/D2.png)
+
+![Adaptive API Protection Dashboard - View 3](screenshots/D3.png)
+
+![Adaptive API Protection Dashboard - View 4](screenshots/D4.png)
 
 ### Metrics
 
-![Metrics](docs/screenshots/metrics.png)
+The metrics view provides visibility into request traffic, protection statistics, and API performance.
+
+![Real-Time Metrics](screenshots/Metrics.png)
 
 ### Threat Monitoring
 
-![Threat Monitoring](docs/screenshots/threats.png)
+The threat monitoring view displays the current threat state and related protection information.
 
-### Security Events
-
-![Security Events](docs/screenshots/events.png)
+![Threat Monitoring](screenshots/ThreatMonitoring.png)
 
 ### Algorithm Monitoring
 
-![Algorithms](docs/screenshots/algorithms.png)
+The algorithm monitoring view shows the rate-limiting strategy used by the protection layer and its behavior over time.
 
-> Screenshots will be added as the project presentation is finalized.
+![Algorithm Monitoring](screenshots/Algorithm%20Monitoring.png)
+
+### Security Events
+
+The security events view provides visibility into important protection and traffic events.
+
+![Security Events](screenshots/SecurityEvents.png)
 
 ---
 
@@ -342,6 +356,16 @@ Provides real-time dashboard updates through SSE.
 
 ```text
 adaptive-api-protection-system/
+│
+├── screenshots/
+│   ├── Dashboard.png
+│   ├── D2.png
+│   ├── D3.png
+│   ├── D4.png
+│   ├── Metrics.png
+│   ├── ThreatMonitoring.png
+│   ├── Algorithm Monitoring.png
+│   └── SecurityEvents.png
 │
 ├── src/
 │   └── main/
@@ -530,7 +554,7 @@ Demo: Coming soon
 
 ## Project Status
 
-**Active development / completed core implementation**
+**Core implementation completed**
 
 The core adaptive protection, monitoring, Redis integration, and real-time dashboard functionality have been implemented.
 
@@ -543,6 +567,7 @@ The core adaptive protection, monitoring, Redis integration, and real-time dashb
 MCA | Software Developer
 
 GitHub:
+
 https://github.com/pavan-software-dev
 
 ---
